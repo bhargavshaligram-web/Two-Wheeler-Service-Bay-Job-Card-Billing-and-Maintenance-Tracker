@@ -6,12 +6,12 @@
 ## 5.2 Student Information
 - **Student Name:** Bhargav Shaligram
 - **Roll Number (CRN):** 25112004
-- **Division / Batch:** TBD
+- **Division / Batch:** Entc S.Y.B.tech
 - **Project Title:** Authorized Two-Wheeler Service Bay Job-Card, Billing, and Periodic Maintenance Tracker
-- **GitHub Repository Link:** TBD
+- **GitHub Repository Link:** https://github.com/bhargavshaligram-web/Two-Wheeler-Service-Bay-Job-Card-Billing-and-Maintenance-Tracker
 
 ## 5.3 Engineering Scenario
-- **Selected Domain:** Automotive / Equipment Maintenance
+- **Selected Domain:** Embedded Automotive
 - **Real-World Situation:** Authorized two-wheeler service centers handle dozens of motorcycles and scooters every day for general servicing, periodic maintenance, breakdown repairs, and warranty checks. Each vehicle entering the bay requires a numbered job card, an itemized record of parts and labor, an accurate GST bill, and a reliable tracker for the next periodic service.
 - **Where the Problem Occurs:** At the service advisor desk and billing counter of an authorized two-wheeler service bay.
 - **Who Faces the Problem:** Service advisors, mechanics, billing clerks, bay supervisors, and two-wheeler owners who depend on accurate job records, bills, and maintenance reminders.
