@@ -1,0 +1,32 @@
+# Build outputs and object files
+build/
+*.o
+*.obj
+*.d
+*.a
+*.so
+*.dll
+*.exe
+*.out
+a.out
+
+# Test artifacts and temporary files
+tests/tmp_*
+*.tmp
+*.log
+temp_*.txt
+
+# Core dumps and crash reports
+core
+core.*
+*.stackdump
+
+# OS and editor / IDE files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+*.sublime-*
