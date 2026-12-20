@@ -1,6 +1,6 @@
 CC       = gcc
 CXX      = g++
-CFLAGS   = -std=c11 -Wall -Wextra -Wpedantic -Iinclude
+CFLAGS   = -std=c++11 -Wall -Wextra -Wpedantic -Iinclude
 CXXFLAGS = -std=c++11 -Wall -Wextra -Wpedantic -Iinclude
 GTEST_FLAGS = -lgtest -lgtest_main -pthread
 
