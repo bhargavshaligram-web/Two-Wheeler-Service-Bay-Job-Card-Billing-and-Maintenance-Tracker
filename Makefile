@@ -1,7 +1,7 @@
 CC       = gcc
 CXX      = g++
 CFLAGS   = -std=c++11 -Wall -Wextra -Wpedantic -Iinclude
-CXXFLAGS = -std=c++11 -Wall -Wextra -Wpedantic -Iinclude
+CXXFLAGS = -std=c++17 -Wall -Wextra -Wpedantic -Iinclude
 GTEST_FLAGS = -lgtest -lgtest_main -pthread
 
 SRC_DIR   = src
